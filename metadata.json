@@ -1,0 +1,6 @@
+{
+  "name": "LifeDose – Smart Medicine Expiry & Donation Management",
+  "description": "Care Better. Waste Less. Track medicine expiry, prevent pharmaceutical waste, and coordinate NGO and pharmacy donations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
