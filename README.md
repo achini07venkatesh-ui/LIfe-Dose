@@ -209,8 +209,5 @@ To create a smarter and more responsible healthcare ecosystem where usable medic
 
 **LifeDose – Care Better. Waste Less.**
 
----
-
-⭐ If you find this project meaningful, consider giving the repository a star!
 
 
