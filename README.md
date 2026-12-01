@@ -205,9 +205,9 @@ LifeDose aims to contribute towards:
 
 ## ❤️ Our Vision
 
-To create a smarter and more responsible healthcare ecosystem where usable medicines are managed efficiently, unnecessary wastage is minimized, and essential medicines can reach people who need them.
+To create a smarter and more responsible healthcare ecosystem where usable medicines are managed efficiently, unnecessary wastage is minimized, and essential medicines can reach people who need them..
 
-**LifeDose – Care Better. Waste Less.**
+**LifeDose –  Care Better. Waste Less.**
 
 
 
