@@ -1,4 +1,4 @@
-# 💊 LifeDose – Smart Medicine Expiry & Donation Management
+# 💊 LifeDose – Smart Medicine Expiry & Donation Management.
 
 ### Care Better. Waste Less.
 
